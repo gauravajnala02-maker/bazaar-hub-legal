@@ -1,5 +1,7 @@
-# bazaar-hub-legal
-Official Privacy Policy and Terms of Service for Bazaar Hub.
+# Bazaar Hub
+
+Welcome to the official legal website of Bazaar Hub.
+
 ## Legal Documents
 
 - [Privacy Policy](privacy-policy.md)
