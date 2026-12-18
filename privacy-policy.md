@@ -1,84 +1,75 @@
-# Terms of Service – Bazaar Hub
+# Privacy Policy – Bazaar Hub
 
 **Last Updated: December 18, 2026**
 
-## 1. Introduction
+Bazaar Hub (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how our Pi-powered digital marketplace collects, uses, and protects information.
 
-Welcome to Bazaar Hub, a Pi-powered digital marketplace connecting buyers and sellers. By accessing or using Bazaar Hub, you agree to these Terms of Service.
+## 1. Information We Collect
 
-## 2. Eligibility
+We may collect information such as:
 
-Users must provide accurate information and comply with applicable laws. Users under 18 must use the platform only with legally required parental or guardian consent.
+- Pi Network account information used for authentication.
+- Profile information provided by users.
+- Marketplace listings and product details.
+- Transaction-related information.
+- Information users provide when contacting other users or using marketplace features.
 
-## 3. User Accounts
+We collect only information needed to provide and improve our services.
 
-Users are responsible for maintaining the security of their accounts and all activities performed through them.
+## 2. How We Use Information
 
-## 4. Marketplace Services
+We use collected information to:
 
-Bazaar Hub provides a platform where users can create listings, discover products, and connect with buyers and sellers.
+- Provide and operate Bazaar Hub.
+- Authenticate users through Pi Network.
+- Connect buyers and sellers.
+- Display marketplace listings.
+- Support transactions and marketplace activities.
+- Improve platform security and user experience.
+- Respond to user questions and support requests.
 
-Bazaar Hub does not automatically own, manufacture, or sell products listed by independent sellers.
+## 3. Pi Network Integration
 
-## 5. Pi Network Integration
+Bazaar Hub may use Pi Network services for authentication and other supported features.
 
-Bazaar Hub may use Pi Network authentication and payment services where supported.
+Pi Network may process information according to its own privacy policies and terms. Users should review Pi Network's applicable policies.
 
-Pi transactions must follow applicable Pi Network rules. Blockchain transactions may be irreversible.
+## 4. Information Sharing
 
-Users are responsible for verifying transaction details before confirming payments.
+We do not sell users' personal information.
 
-## 6. Buyer Responsibilities
+Information may be shared when necessary to:
 
-Buyers should verify product descriptions, prices, seller information, and delivery arrangements before making purchases.
+- Provide marketplace services.
+- Connect buyers and sellers.
+- Comply with applicable laws.
+- Protect users, the platform, and its security.
 
-## 7. Seller Responsibilities
+## 5. Data Security
 
-Sellers must provide accurate product information, honest pricing, and lawful products.
+We take reasonable measures to protect user information against unauthorized access, misuse, or disclosure.
 
-Sellers are responsible for fulfilling their orders and complying with applicable consumer protection laws.
+However, no online platform can guarantee complete security.
 
-## 8. Prohibited Activities
+## 6. Data Retention
 
-Users must not:
-- Sell illegal or prohibited products.
-- Post fraudulent or misleading listings.
-- Engage in scams or payment fraud.
-- Violate intellectual property rights.
-- Harass or threaten other users.
-- Attempt to compromise platform security.
+We retain information only for as long as reasonably necessary to provide our services, meet legal obligations, resolve disputes, and maintain platform security.
 
-## 9. Payments and Refunds
+## 7. Children's Privacy
 
-Payment methods, refunds, cancellations, and disputes will be subject to the applicable marketplace policies and relevant laws.
+Bazaar Hub is not intended for children under 13. We do not knowingly collect personal information from children under 13.
 
-Pi blockchain transactions may not be reversible through Bazaar Hub.
+## 8. Account and Data Requests
 
-## 10. Account Suspension
+Users may contact us to request help with their account or personal information. We will review requests in accordance with applicable laws and our operational requirements.
 
-Bazaar Hub may restrict or suspend accounts involved in fraudulent, illegal, or abusive activities, subject to applicable laws.
+## 9. Changes to This Privacy Policy
 
-## 11. Limitation of Liability
+We may update this Privacy Policy from time to time. Any changes will be published on this page with an updated date.
 
-Bazaar Hub is a marketplace platform. To the extent permitted by law, we are not responsible for independent sellers' products, representations, or actions.
+## 10. Contact Us
 
-Nothing in these Terms excludes liability that cannot legally be excluded.
-
-## 12. Privacy
-
-Use of Bazaar Hub is also governed by our Privacy Policy.
-
-## 13. Changes to These Terms
-
-We may update these Terms from time to time. Updated versions will be published on this website.
-
-## 14. Governing Law
-
-These Terms will be governed by applicable laws of India, subject to applicable consumer protection requirements.
-
-## 15. Contact Us
-
-For questions or support:
+For questions or privacy-related requests, contact us:
 
 **Email:** Gauravajnala02@gmail.com
 
